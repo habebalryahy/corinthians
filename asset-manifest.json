@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/corinthians/static/css/main.f8083be6.css",
+    "main.js": "/corinthians/static/js/main.997f4b25.js",
+    "index.html": "/corinthians/index.html",
+    "main.f8083be6.css.map": "/corinthians/static/css/main.f8083be6.css.map",
+    "main.997f4b25.js.map": "/corinthians/static/js/main.997f4b25.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8083be6.css",
+    "static/js/main.997f4b25.js"
+  ]
+}
