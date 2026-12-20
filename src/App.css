@@ -1,0 +1,24 @@
+:root{
+    --color-darksest:#1f2122;
+    --color-dark:#27292a;
+    --color-light:#fff;
+    --color-primary:rgb(148, 33, 33);
+    --color-icons: yellow;
+    --color-bg-body:var(--color-darksest);
+    --distance-primary:50px;
+    --padding-primary:var( --distance-primary);
+    --margin-primary:var( --distance-primary);
+    --border-radius-primary: 25px;
+    --font-wight-bold:900;
+    --font-wight-normal:400;
+}
+body{
+   background-color: var(--color-darksest);
+}
+
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
